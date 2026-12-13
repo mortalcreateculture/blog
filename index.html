@@ -1,0 +1,21 @@
+---
+layout: default
+---
+<header class="hero"><div class="wrap r">
+<p class="eyebrow">Mortal Create Culture</p>
+<h1 class="en">BORN MORTAL.<br>BUILT EVERYTHING.</h1>
+<p class="zh">凡 創 文 明</p>
+<div class="cta"><a class="btn p" href="#latest">開始閱讀</a><a class="btn g" href="{{ '/about/' | relative_url }}">關於凡創 ›</a></div>
+</div></header>
+
+<section class="wrap topics">
+<div class="r"><h2>五個主題</h2><p class="sub">Five ways of building a world.</p></div>
+<div class="tgrid">{% for t in site.topics %}
+<a class="topic r" href="{{ '/' | append: t.key | append: '/' | relative_url }}"><span class="mk">{{ t.mark }}</span><h3>{{ t.zh }}<small>{{ t.en }}</small></h3><p>{{ t.desc }}</p><span class="count">{{ site.categories[t.key] | size }} 篇文章</span></a>
+{% endfor %}</div>
+</section>
+
+<section class="wrap list" id="latest">
+<div class="r"><h2>最新文章</h2><p class="sub">Latest Writing</p></div>
+{% for p in site.posts limit:9 %}{% include card.html p=p %}{% endfor %}
+</section>

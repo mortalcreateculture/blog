@@ -1,0 +1,14 @@
+---
+layout: default
+---
+{% assign t = site.topics | where: 'key', page.topic | first %}
+{% assign posts = site.categories[t.key] %}
+<header class="phead"><div class="wrap r">
+<span class="bigmark">{{ t.mark }}</span>
+<p class="eyebrow">{{ t.en }}</p>
+<h1>{{ t.zh }}</h1>
+<p class="sub">{{ t.desc }}</p>
+</div></header>
+<section class="wrap list">
+{% for p in posts %}{% include card.html p=p %}{% else %}<p class="empty">文章正在書寫中，敬請期待。</p>{% endfor %}
+</section>

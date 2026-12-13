@@ -1,0 +1,19 @@
+title: 凡創文明
+tagline: BORN MORTAL. BUILT EVERYTHING.
+description: 凡創文明 Mortal Create Culture——關於命理、小說、閱讀、育兒與生活的書寫。
+url: https://www.mortalcreateculture.com
+lang: zh_TW
+author: 凡創文明
+permalink: /:categories/:title/
+timezone: Asia/Taipei
+plugins: [jekyll-feed, jekyll-sitemap, jekyll-seo-tag]
+feed: {path: feed.xml}
+exclude: [README.md, Gemfile, Gemfile.lock]
+topics:
+  - {key: destiny,   zh: 命理, en: Destiny,   mark: 命, desc: 八字、紫微與天地人之間的秩序。}
+  - {key: fiction,   zh: 小說, en: Fiction,   mark: 說, desc: 虛構之中，照見真實。}
+  - {key: reading,   zh: 閱讀, en: Reading,   mark: 讀, desc: 與書對坐，與古今對話。}
+  - {key: parenting, zh: 育兒, en: Parenting, mark: 育, desc: 陪一個生命，從零開始建造世界。}
+  - {key: life,      zh: 隨筆, en: Life,      mark: 隨, desc: 日常的光，生活的紋理。}
+defaults:
+  - {scope: {path: "", type: posts}, values: {layout: post}}

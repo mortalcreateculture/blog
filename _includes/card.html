@@ -1,0 +1,6 @@
+{% assign c = site.topics | where: 'key', include.p.categories.first | first %}<a class="post r" href="{{ include.p.url | relative_url }}">
+<span class="meta"><b>{{ c.zh }} {{ c.en }}</b> · <time datetime="{{ include.p.date | date_to_xmlschema }}">{{ include.p.date | date: '%Y.%m.%d' }}</time></span>
+<h3>{{ include.p.title }}</h3>
+<p>{{ include.p.excerpt | strip_html | truncate: 90 }}</p>
+<span class="more">閱讀全文 ›</span>
+</a>
