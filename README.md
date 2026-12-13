@@ -3,16 +3,23 @@
 ## 發新文章（手機也能操作）
 1. 進入 `_posts` 資料夾 → **Add file → Create new file**
 2. 檔名格式：`年-月-日-英文或拼音.md`，例如 `2026-12-20-ziwei-intro.md`
-3. 內容開頭貼上：
+3. 內容開頭**直接複製這個範本**，只改引號裡的字和 category：
 ```
 ---
-title: 文章標題
-category: destiny
+title: "在這裡寫標題"
+category: fiction
 ---
 
 正文從這裡開始……
 ```
 4. 按 **Commit changes**，約 1 分鐘後自動上線。
+
+## ⚠️ 三條規則（避免出錯）
+1. 冒號用英文半形 `:`，後面**一定空一格**（不要用中文「：」）
+2. 標題一律用英文雙引號包起來：`title: "「老皮」"`
+3. category 只能填下表 5 個英文字之一
+
+出錯時到 [Actions](https://github.com/mortalcreateculture/blog/actions) 查看，紅色 ✗ 代表那篇格式有問題。
 
 ## category 對照
 | 主題 | 填寫 |
