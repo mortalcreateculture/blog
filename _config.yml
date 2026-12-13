@@ -8,7 +8,7 @@ permalink: /:categories/:title/
 timezone: Asia/Taipei
 plugins: [jekyll-feed, jekyll-sitemap, jekyll-seo-tag]
 feed: {path: feed.xml}
-exclude: [README.md, Gemfile, Gemfile.lock]
+exclude: [CLAUDE.md, README.md, Gemfile, Gemfile.lock]
 topics:
   - {key: destiny,   zh: 命理, en: Destiny,   mark: 命, desc: 八字、紫微與天地人之間的秩序。}
   - {key: fiction,   zh: 小說, en: Fiction,   mark: 說, desc: 虛構之中，照見真實。}
